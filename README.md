@@ -1471,6 +1471,7 @@ free AI tools · best AI tools for students · AI coding assistants · open-sour
 - [Onlook](https://onlook.com/)
 - [Pico](https://picoapps.xyz/)
 - [Magic Patterns](https://www.magicpatterns.com/)
+- [Kite](https://kite.new/)
 - [Vercel](https://vercel.com/)
 - [GitHub Copilot](https://github.com/features/copilot)
 - [Cursor](https://cursor.com/)
