@@ -1338,6 +1338,7 @@ free AI tools · best AI tools for students · AI coding assistants · open-sour
 -   [MarketingBlocks AI](http://marketingblocks.ai)
 -   [Octie.ai](http://octie.ai)
 -   [SaleWhale](http://salewhale.chat)
+-   [Sofia](https://www.sofia-post.com/en)
 -   [Speaq.ai](https://www.speaq.ai/)
 -   [unbounce](http://unbounce.com)
 -   [Akkio](https://www.akkio.com/)
