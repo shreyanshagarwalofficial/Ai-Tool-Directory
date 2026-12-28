@@ -1786,6 +1786,7 @@ free AI tools · best AI tools for students · AI coding assistants · open-sour
 -   [FilmForge](http://filmforge.uwu.ai)
 -   [Fliki](http://fliki.ai?via=beth0)
 -   [Gling](http://www.gling.ai)
+-   [LobbyClip](https://www.lobbyclip.com/)
 -   [Move](https://www.move.ai/)
 -   [Pictory](http://pictory.ai?ref=milana31)
 -   [Story Bard](http://www.storybard.co)
