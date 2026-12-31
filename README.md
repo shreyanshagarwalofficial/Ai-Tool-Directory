@@ -543,6 +543,7 @@ free AI tools · best AI tools for students · AI coding assistants · open-sour
 -   [AI Answers by Cohere](http://cohere.io)
 -   [Bahasa](http://www.bahasa.ai)
 -   [EddyAI](http://eddyai.com)
+-   [QuatroChat](https://quatrochat.com)
 -   [ResolveAI](http://resolveai.co)
 
 ## Education & Learning
