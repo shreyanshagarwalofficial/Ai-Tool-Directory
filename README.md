@@ -1802,6 +1802,7 @@ free AI tools · best AI tools for students · AI coding assistants · open-sour
 - [Kling AI](https://klingai.com/)
 - [Luma Dream Machine](https://lumalabs.ai/)
 - [Google Veo](https://deepmind.google/models/veo/)
+- [GenPlenty](https://genplenty.com/)
 - [Adobe Firefly Video](https://firefly.adobe.com/)
 - [HeyGen](https://www.heygen.com/)
 - [Synthesia](https://www.synthesia.io/)
